@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="TAskManager.csproj" Id="47e44e3c-b96e-4760-82ec-84aeddd81044" />
+  <Project Path="TaskManager.Tests/TaskManager.Tests.csproj" Id="9e092c74-581e-406f-a26a-2a083ac50f46" />
+</Solution>
